@@ -1,0 +1,87 @@
+/* Write your code here. */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.hd {
+  font-family: roboto;
+  text-align: center;
+}
+.bg-cntnr {
+  display: flex;
+  height: 100vh;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.box-cntnr {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+.box {
+  font-family: bree-serif;
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  margin: 20px;
+}
+.box1 {
+  background-color: #fbbf24;
+  width: 80px;
+  height: 80px;
+  margin: 10px 0px;
+}
+.box2 {
+  background-color: #38bdf8;
+  width: 120px;
+  height: 120px;
+  margin: 10px 0px;
+}
+.box3 {
+  background-color: #ec4899;
+  width: 160px;
+  height: 160px;
+  margin: 10px 0px;
+}
+
+@media (min-width: 768px) {
+  body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .box-cntnr {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-around;
+  }
+
+  .box1 {
+    background-color: #fbbf24;
+    width: 100px;
+    height: 100px;
+    margin: 0px 10px;
+  }
+  .box2 {
+    background-color: #38bdf8;
+    width: 200px;
+    height: 200px;
+    margin: 0px 10px;
+  }
+  .box3 {
+    background-color: #ec4899;
+    width: 300px;
+    height: 300px;
+    margin: 0px 10px;
+  }
+}
